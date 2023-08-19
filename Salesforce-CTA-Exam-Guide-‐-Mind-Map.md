@@ -1,4 +1,5 @@
-Welcome to the My-CTA-Journey wiki!
+Knowing the mechanics of battlefield is more important to plan and prepare yourself.
 
 
-![Salesforce CTA Exam Guide - Mind Map - Sudhir Kumar](https://github.com/sudhirkumar4cta/My-CTA-Journey/assets/142099415/8bc6dc05-a175-42f8-a515-0224ca263402)
+
+![Salesforce CTA Exam Guide ‐ Mind Map](https://github.com/sudhirkumar4cta/My-CTA-Journey/assets/142099415/e62c8673-d4dd-4ac6-a276-669d51498910)
